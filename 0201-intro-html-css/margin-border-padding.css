@@ -1,0 +1,15 @@
+div {
+  width: 100px;
+  height: 100px;
+  border: 1px solid salmon;
+}
+
+#box-02 {
+  /* margin-top: 10px; 
+    margin-left: 25px; */
+  /* margin: 10px 0px 0px 25px; clockwise: top right bottom left*/
+  /* margin: 10px 25px; pairing: topBottom, leftRight */
+  margin: 25px; /* around */
+  padding-top: 10px;
+  padding-left: 30px;
+}
