@@ -1,0 +1,21 @@
+html {
+  font-size: 16px;
+  /* default rem is 16px */
+}
+
+#wrapper {
+  font-size: 72px;
+}
+
+#wrapper > h1 {
+  font-size: 1em;
+  margin-left: 2em;
+  /* refers to font-size
+    so font-size = 72px
+    margin-left = 144px */
+}
+
+#container > p {
+  font-size: 2rem;
+  /* 32px */
+}
