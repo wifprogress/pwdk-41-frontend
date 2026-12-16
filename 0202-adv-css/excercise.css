@@ -1,0 +1,85 @@
+body {
+  background-color: #f2eae2;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  height: 450px;
+  width: 600px;
+  top: 175px;
+  left: 420px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  position: relative;
+}
+
+.card-image {
+  width: 337.69px;
+  height: 450px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 10px;
+}
+
+.card-image > img {
+  border-radius: 10px 0 0 10px;
+}
+
+.card-label {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 5px;
+  color: #6c7289;
+  position: absolute;
+  width: 92;
+  height: 15;
+  top: 32px;
+  left: 331.5px;
+}
+
+.card-name {
+  font-family: Fraunces;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: 0px;
+}
+
+.card-desc {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 23px;
+  letter-spacing: 0px;
+  color: #6c7289;
+}
+
+.card-price {
+  font-family: Fraunces;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  color: #3d8168;
+}
+
+.card-price-old {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 23px;
+  letter-spacing: 0px;
+  text-decoration: line-through;
+  color: #6c7289;
+}
+
+.add-cart {
+  background-color: #3d8168;
+}

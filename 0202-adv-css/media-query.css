@@ -1,9 +1,9 @@
 /* Mobile First Approach */
 /* standar modern menggunakan mobile first approach karena lebih ringan untuk mobile device */
 /* Mobile: 0px-480px */
-/* #title01{
-    color: green;
-} */
+#title01 {
+  color: green;
+}
 
 /* Tablet: 481px-769px */
 @media screen and (min-width: 481px) {
