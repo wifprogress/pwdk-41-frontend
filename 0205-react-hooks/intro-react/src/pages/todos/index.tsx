@@ -20,12 +20,18 @@ export default function TodosPage() {
     const location = inputLocation?.current?.value ?? "";
     const date = inputDate?.current?.value ?? "";
 
+    let todoExist = false;
+
     setTodos((prev) => [...prev, { todo, location, date }]);
 
     for (let i = 0; i < todos.length; i++) {
-      if (todos[i]?.date === date) {
-        alert(`anjing`);
+      if (todos[i].todo === todo && todos[i]?.date === date) {
+        return alert(`anjing`);
       }
+
+      // if (todoExist === true) {
+      //   console.log(`asd`);
+      // }
     }
   };
   return (
