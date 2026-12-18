@@ -29,7 +29,7 @@ export default function SideEffectPage() {
 
   return (
     <>
-      {console.log("Rendering element")}
+      {console.log("Rendering elmnt")}
       <h1>Side Effect</h1>
       {users?.map((user, index) => {
         return (
@@ -42,4 +42,3 @@ export default function SideEffectPage() {
     </>
   );
 }
-    
